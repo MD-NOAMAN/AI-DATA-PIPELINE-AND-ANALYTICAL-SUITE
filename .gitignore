@@ -43,3 +43,7 @@ Thumbs.db
 * **Python, IDE & OS files:** Excludes virtual environments, bytecode caches, editor settings, and Windows/macOS metadata files[cite: 2].
 
 Once you save this as `.gitignore` in your project root, run `git status` to make sure none of those local files are queued up before committing.
+# --- Runtime Logs ---
+log
+*.log
+logs/
