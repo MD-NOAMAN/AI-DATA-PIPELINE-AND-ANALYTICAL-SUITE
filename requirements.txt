@@ -8,3 +8,16 @@ langchain-google-genai
 google-generativeai
 sqlalchemy
 duckdb
+streamlit
+pandas
+duckdb
+plotly
+groq
+langchain-groq
+reportlab
+python-dotenv
+numpy
+openpyxl
+requests
+langchain-groq
+python-dotenv
