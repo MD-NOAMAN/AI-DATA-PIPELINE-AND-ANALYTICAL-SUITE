@@ -1,0 +1,45 @@
+# --- Environment & API Keys ---
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# --- DuckDB Warehouse & Database Files ---
+warehouse.duckdb
+warehouse.duckdb.wal
+*.duckdb
+*.duckdb.wal
+*.wal
+*.tmp
+
+# --- Saved Reports & Generated Exports ---
+bi_reports/
+reports/
+exports/
+*.pdf
+Analytics_Report*.pdf
+*.xlsx
+*.png
+
+# --- Python & IDE Caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+
+# --- OS Specific Files ---
+.DS_Store
+Thumbs.db
+```[cite: 2, 3, 7, 8, 10]
+
+### Why Each Group Is Included
+* **Environment & secrets:** Keeps `GROQ_API_KEY` and any local `.env` or `.streamlit/secrets.toml` files off GitHub while keeping `.env.example` if you add one[cite: 2, 3, 34].
+* **DuckDB warehouse:** Prevents local `warehouse.duckdb` files and write-ahead logs (`.wal`) from bloating your repository or leaking local datasets[cite: 2, 7, 10].
+* **Reports & exports:** Ignores runtime JSON report snapshots saved in `bi_reports/` as well as generated PDF/Excel/PNG export files[cite: 2, 8, 10].
+* **Python, IDE & OS files:** Excludes virtual environments, bytecode caches, editor settings, and Windows/macOS metadata files[cite: 2].
+
+Once you save this as `.gitignore` in your project root, run `git status` to make sure none of those local files are queued up before committing.
